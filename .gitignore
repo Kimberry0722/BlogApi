@@ -45,13 +45,6 @@ Logs/
 Thumbs.db
 desktop.ini
 
-# Docker
-docker-compose.override.yml
-**/Dockerfile
-**/docker-compose*.yml
-**/docker-compose*.yaml
-**/docker-compose.override.yml
-
 # Secrets
 .env
 appsettings.*.local.json
