@@ -1,0 +1,62 @@
+# Visual Studio / Rider / VS Code
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+.nuget/packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Core
+wwwroot/lib/
+*.log
+Logs/
+*.vspscc
+*.vssscc
+.vs/
+
+# EF Core Migrations / Database
+**/Migrations/
+*.db
+*.sqlite
+*.mdf
+*.ldf
+
+# Rider IDE
+.idea/
+*.iml
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+docker-compose.override.yml
+**/Dockerfile
+**/docker-compose*.yml
+**/docker-compose*.yaml
+**/docker-compose.override.yml
+
+# Secrets
+.env
+appsettings.*.local.json
+secrets.json
+
+# User-specific files
+*.swp
+*~
